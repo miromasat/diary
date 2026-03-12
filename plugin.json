@@ -1,0 +1,27 @@
+{
+  "name": "diary",
+  "description": "Summarize uncommitted Git work and append a standardized daily diary entry.",
+  "version": "1.0.0",
+  "author": {
+    "name": "miromasat",
+    "url": "https://github.com/miromasat"
+  },
+  "homepage": "https://github.com/miromasat/diary",
+  "repository": "https://github.com/miromasat/diary",
+  "license": "MIT",
+  "keywords": [
+    "copilot-cli",
+    "plugin",
+    "skill",
+    "git",
+    "diary",
+    "worklog"
+  ],
+  "category": "productivity",
+  "tags": [
+    "skills",
+    "git",
+    "journaling"
+  ],
+  "skills": "skills/"
+}
